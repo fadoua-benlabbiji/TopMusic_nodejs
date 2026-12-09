@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; background: #111; color: #fff; margin: 0; padding: 20px; }
+h1 { text-align: center; }
+#music-container { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+.music-card { background: #1e1e1e; border-radius: 10px; overflow: hidden; }
+.music-card img { width: 100%; display: block; }
+.card-content { padding: 12px; }
+.rank { color: #fa2d48; font-size: 12px; font-weight: bold; margin: 0; }
+.song-title { margin: 6px 0; }
+.artist, .album { margin: 4px 0; color: #bbb; }
+.song-link { display: inline-block; margin-top: 8px; color: #fa2d48; text-decoration: none; }
+.loading-message { text-align: center; }
