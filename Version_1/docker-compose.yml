@@ -1,0 +1,21 @@
+services:
+  web:
+    build: .
+    ports: ["3000:3000"]
+    environment:
+      APPLE_URL: http://apple:3001
+      DEEZER_URL: http://deezer:3002
+    depends_on: [apple, deezer]
+  apple:
+    build: { context: ., dockerfile: provider_apple/Dockerfile }
+    environment:
+      APPLE_COUNTRY: fr
+      REDIS_URL: redis://redis:6379
+    depends_on: [redis]
+  deezer:
+    build: { context: ., dockerfile: provider_deezer/Dockerfile }
+    environment:
+      REDIS_URL: redis://redis:6379
+    depends_on: [redis]
+  redis:
+    image: redis:8-alpine

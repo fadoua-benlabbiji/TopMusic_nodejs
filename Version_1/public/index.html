@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TopMusic - Top 10</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="brand"><span>♫ Music</span></div>
+        <span class="header-label" data-provider-name>Apple Music</span>
+    </header>
+    <main class="container" id="charts">
+        <section class="music-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Les titres populaires</h2>
+                    <p>Les 10 meilleures chansons sur <span data-provider-name>Apple Music</span>.</p>
+                </div>
+                <span class="top-badge">TOP 10</span>
+            </div>
+            <div class="provider-switch">
+                <button type="button" data-provider="apple">Apple Music</button>
+                <button type="button" data-provider="deezer">Deezer</button>
+            </div>
+            <div class="list-header"><span>#</span><span>CHANSON</span><span>ARTISTE</span></div>
+            <div id="music-container" class="music-list"></div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
